@@ -3,8 +3,8 @@ const gamesList = [
   { key: "all", name: "كل الأقسام", icon: "✦", image: "" },
   { key: "robux", name: "شحن روبوكس", icon: "⚡", image: "images/robox.png" },
   { key: "mm2", name: "MM2", icon: "🗡️", image: "images/mm2.png" },
-  { key: "bloxfruits", name: "Blox Fruits", icon: "🍎", image: "images/blox%20fruits" },
-  { key: "adoptme", name: "Adopt Me!", icon: "🐾", image: "images/Turtle%20Pet.png.webp" },
+  { key: "bloxfruits", name: "Blox Fruits", icon: "🍎", image: "images/blox-fruits.png" },
+  { key: "adoptme", name: "Adopt Me!", icon: "🐾", image: "images/turtle.webp" },
   { key: "other", name: "ألعاب أخرى", icon: "🎮", image: "" }
 ];
 
@@ -42,7 +42,7 @@ const products = [
     image: "images/robox.png",
     desc: "باقة وسط لتطوير السكن أو شراء قيم باس.",
     details: "شحن 500 روبوكس لحسابك لتطوير شخصيتك أو تفعيل القيم باس في ألعابك المفضلة.",
-    price: 20
+    price: 23
   },
   {
     id: 4,
@@ -53,7 +53,7 @@ const products = [
     image: "images/robox.png",
     desc: "باقة مميزة تفتح لك خيارات أوسع في المابات.",
     details: "شحن 700 روبوكس لحسابك في روبلوكس بتسليم سريع ومنظم بعد تأكيد الإيصال.",
-    price: 28
+    price: 30
   },
   {
     id: 5,
@@ -76,7 +76,7 @@ const products = [
     image: "images/robox.png",
     desc: "باقة الألف روبوكس بسعر أوفر وتنفيذ سريع.",
     details: "شحن 1000 روبوكس لحسابك في روبلوكس مع متابعة مباشرة حتى وصول الرصيد.",
-    price: 40
+    price: 48
   },
   {
     id: 7,
@@ -87,7 +87,7 @@ const products = [
     image: "images/robox.png",
     desc: "باقة كبيرة تناسب الباقات المميزة والملابس النادرة.",
     details: "شحن 1500 روبوكس لحسابك في روبلوكس بطريقة آمنة وموثوقة.",
-    price: 58
+    price: 60
   },
   {
     id: 8,
@@ -99,7 +99,7 @@ const products = [
     image: "images/robox.png",
     desc: "باقة VIP الضخمة بأفضل قيمة مقابل السعر.",
     details: "شحن 2000 روبوكس لحسابك في روبلوكس مع أولوية في التنفيذ والتأكيد.",
-    price: 75
+    price: 80
   },
   {
     id: 9,
@@ -133,9 +133,9 @@ const products = [
     gameLabel: "MM2",
     badge: "نادر ✨",
     icon: "🗡️",
-    image: "images/Corrupt.png",
+    image: "images/corrupt.png",
     desc: "سكين Corrupt الكلاسيكي داخل Murder Mystery 2.",
-    price: 12
+    price: 17
   },
   {
     id: 21,
@@ -145,7 +145,7 @@ const products = [
     icon: "🗡️",
     image: "images/old-glory.png",
     desc: "سكين Old Glory بالنجوم والشريط المميز.",
-    price: 15
+    price: 10
   },
   {
     id: 22,
@@ -153,7 +153,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔮",
-    image: "images/Elderwood.png",
+    image: "images/elderwood.png",
     desc: "منجل Elderwood Scythe بتفاصيل بنفسجية غامضة.",
     price: 10
   },
@@ -195,7 +195,7 @@ const products = [
     icon: "🍬",
     image: "images/sugar.png",
     desc: "مسدس Sugar الأحمر بتصميم مميز.",
-    price: 10
+    price: 7
   },
   {
     id: 28,
@@ -205,7 +205,7 @@ const products = [
     icon: "🍭",
     image: "images/candy.png",
     desc: "سكين Candy الكلاسيكي الشهير.",
-    price: 12
+    price: 9
   },
   {
     id: 29,
@@ -215,7 +215,7 @@ const products = [
     icon: "🔫",
     image: "images/hallowgun.png",
     desc: "مسدس Hallowgun بتصميم الهالوين.",
-    price: 10
+    price: 8
   },
   {
     id: 30,
@@ -223,7 +223,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🤍",
-    image: "images/pearl.png%20.png",
+    image: "images/pearl.png",
     desc: "سلاح Pearl بإطلالة لؤلؤية ناعمة.",
     price: 16
   },
@@ -243,7 +243,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🎄",
-    image: "images/xmax.png",
+    image: "images/xmas.png",
     desc: "سلاح Xmas المميز بإصدار الأعياد.",
     price: 15
   },
@@ -253,7 +253,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🏏",
-    image: "images/Bat_2022.png.webp",
+    image: "images/bat.webp",
     desc: "سلاح Bat النادر بتصميم كلاسيكي قوي.",
     price: 22
   },
@@ -263,7 +263,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🕯️",
-    image: "images/Candleflame_2021.png.webp",
+    image: "images/candleflame.webp",
     desc: "سكين Candleflame بلهب بنفسجي ساطع.",
     price: 20
   },
@@ -273,7 +273,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "👻",
-    image: "images/Spectre_2022.png.webp",
+    image: "images/spectre.webp",
     desc: "مسدس Spectre بتصميم طيفي أنيق.",
     price: 18
   },
@@ -283,9 +283,9 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/Lugercane_2019.png.webp",
+    image: "images/lugercane.webp",
     desc: "مسدس Lugercane الكلاسيكي النادر.",
-    price: 16
+    price: 10
   },
   {
     id: 42,
@@ -294,19 +294,19 @@ const products = [
     gameLabel: "MM2",
     badge: "أسطوري ❄️",
     icon: "🏹",
-    image: "images/Icepiercer_2022.png.webp",
+    image: "images/icepiercer.webp",
     desc: "قوس Icepiercer الجليدي الأسطوري.",
     price: 28
   },
   {
     id: 43,
-    name: "Lightbringer",
+    name: "chroma Lightbringer",
     category: "mm2",
     gameLabel: "MM2",
     icon: "✨",
-    image: "images/Lightbringer.png.webp",
+    image: "images/lightbringer.webp",
     desc: "مسدس Lightbringer المضيء بتفاصيل ذهبية.",
-    price: 14
+    price: 13
   },
   {
     id: 44,
@@ -314,7 +314,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/Luger.png.webp",
+    image: "images/luger.webp",
     desc: "مسدس Luger الذهبي الشهير في MM2.",
     price: 15
   },
@@ -330,7 +330,7 @@ const products = [
     image: "images/buddha.png",
     desc: "فاكهة Buddha + فاكهة Light معاً بسعر مخفض.",
     details: "بكج مثالي للتلفيل السريع والتنقل بين الجزر في Blox Fruits بسعر أوفر من شراء كل فاكهة لوحدها.",
-    price: 28
+    price: 25
   },
   {
     id: 45,
@@ -339,9 +339,9 @@ const products = [
     gameLabel: "Blox Fruits",
     badge: "أسطوري 🔥",
     icon: "🦊",
-    image: "images/Kitsune.png-2.webp",
+    image: "images/kitsune.webp",
     desc: "فاكهة Kitsune الأسطورية بقدرات هجومية وسرعة فائقة.",
-    price: 30
+    price: 15
   },
   {
     id: 35,
@@ -352,7 +352,7 @@ const products = [
     icon: "🟡",
     image: "images/buddha.png",
     desc: "فاكهة Buddha الأكثر طلباً لتسريع التلفيل.",
-    price: 18
+    price: 15
   },
   {
     id: 32,
@@ -392,7 +392,7 @@ const products = [
     icon: "💨",
     image: "images/gas.png",
     desc: "فاكهة Gas بتأثيرات مميزة وحضور قوي.",
-    price: 22
+    price: 20
   },
   {
     id: 46,
@@ -400,9 +400,9 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🔥",
-    image: "images/hellfire.png.webp",
+    image: "images/hellfire.webp",
     desc: "فاكهة نارية بتأثيرات لهب قوية ومميزة.",
-    price: 24
+    price: 25
   },
   {
     id: 47,
@@ -410,7 +410,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🧲",
-    image: "images/Magnet.png-2.webp",
+    image: "images/magnet.webp",
     desc: "فاكهة Magnet بقدرات جذب وتحكم عالية.",
     price: 20
   },
@@ -420,7 +420,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "☠️",
-    image: "images/Venom.png-3.webp",
+    image: "images/venom.webp",
     desc: "فاكهة Venom السامة القوية في القتال والرايد.",
     price: 25
   },
@@ -433,9 +433,9 @@ const products = [
     gameLabel: "Adopt Me!",
     badge: "الأكثر طلباً 🔥",
     icon: "🐢",
-    image: "images/Turtle%20Pet.png.webp",
+    image: "images/turtle.webp",
     desc: "سلحفاة Turtle الأسطورية الأكثر طلباً للتبادل.",
-    price: 25
+    price: 30
   },
   {
     id: 49,
@@ -444,9 +444,9 @@ const products = [
     gameLabel: "Adopt Me!",
     badge: "نادر ✨",
     icon: "🍓",
-    image: "images/straw.png.webp",
+    image: "images/straw.webp",
     desc: "حيوان Strawberry Bat Dragon المميز والمحبوب.",
-    price: 25
+    price: 30
   },
   {
     id: 50,
@@ -454,9 +454,9 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🐮",
-    image: "images/Cow%20AM.png.webp",
+    image: "images/cow.webp",
     desc: "حيوان Cow الكلاسيكي النادر في Adopt Me!.",
-    price: 25
+    price: 40
   },
   {
     id: 51,
@@ -464,7 +464,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🐘",
-    image: "images/Elephant.png.webp",
+    image: "images/elephant.webp",
     desc: "حيوان Elephant النادر من بيضة السفاري.",
     price: 22
   },
@@ -474,7 +474,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🦌",
-    image: "images/Fallow%20Deer.png.webp",
+    image: "images/fallow-deer.webp",
     desc: "غزال Fallow Deer اللطيف بتفاصيل مميزة.",
     price: 15
   },
@@ -484,9 +484,9 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "⚡",
-    image: "images/flash-weasel.png.webp",
+    image: "images/flash-weasel.webp",
     desc: "حيوان Flash Weasel السريع والنشيط.",
-    price: 12
+    price: 15
   },
   {
     id: 55,
@@ -494,9 +494,9 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🔮",
-    image: "images/haetyphoon.png.webp",
+    image: "images/haetae.webp",
     desc: "حيوان Haetae الأسطوري بتأثيرات زرقاء ساحرة.",
-    price: 28
+    price: 30
   },
   {
     id: 56,
@@ -504,9 +504,9 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🍵",
-    image: "images/Matcha_Cat.png.webp",
+    image: "images/matcha-cat.webp",
     desc: "قطة Matcha Cat اللطيفة بإطلالة خضراء ناعمة.",
-    price: 14
+    price: 20
   },
 
   // ==================== ألعاب أخرى ====================
