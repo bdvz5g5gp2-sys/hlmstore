@@ -3,8 +3,8 @@ const gamesList = [
   { key: "all", name: "كل الأقسام", icon: "✦", image: "" },
   { key: "robux", name: "شحن روبوكس", icon: "⚡", image: "images/robox.png" },
   { key: "mm2", name: "MM2", icon: "🗡️", image: "images/mm2.png" },
-  { key: "bloxfruits", name: "Blox Fruits", icon: "🍎", image: "images/blox fruits .png" },
-  { key: "adoptme", name: "Adopt Me!", icon: "🐾", image: "images/Turtle Pet.png.webp" },
+  { key: "bloxfruits", name: "Blox Fruits", icon: "🍎", image: "images/blox-fruits.png" },
+  { key: "adoptme", name: "Adopt Me!", icon: "🐾", image: "images/turtle.webp" },
   { key: "other", name: "ألعاب أخرى", icon: "🎮", image: "" }
 ];
 
@@ -133,7 +133,7 @@ const products = [
     gameLabel: "MM2",
     badge: "نادر ✨",
     icon: "🗡️",
-    image: "images/Corrupt.png",
+    image: "images/corrupt.png",
     desc: "سكين Corrupt الكلاسيكي داخل Murder Mystery 2.",
     price: 12
   },
@@ -153,7 +153,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔮",
-    image: "images/Elderwood.png",
+    image: "images/elderwood.png",
     desc: "منجل Elderwood Scythe بتفاصيل بنفسجية غامضة.",
     price: 10
   },
@@ -223,7 +223,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🤍",
-    image: "images/pearl.png .png",
+    image: "images/pearl.png",
     desc: "سلاح Pearl بإطلالة لؤلؤية ناعمة.",
     price: 16
   },
@@ -243,7 +243,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🎄",
-    image: "images/xmax.png",
+    image: "images/xmas.png",
     desc: "سلاح Xmas المميز بإصدار الأعياد.",
     price: 15
   },
@@ -253,7 +253,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🏏",
-    image: "images/Bat_2022.png.webp",
+    image: "images/bat.webp",
     desc: "سلاح Bat النادر بتصميم كلاسيكي قوي.",
     price: 22
   },
@@ -263,7 +263,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🕯️",
-    image: "images/Candleflame_2021.png.webp",
+    image: "images/candleflame.webp",
     desc: "سكين Candleflame بلهب بنفسجي ساطع.",
     price: 20
   },
@@ -273,7 +273,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "👻",
-    image: "images/Spectre_2022.png.webp",
+    image: "images/spectre.webp",
     desc: "مسدس Spectre بتصميم طيفي أنيق.",
     price: 18
   },
@@ -283,7 +283,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/Lugercane_2019.png.webp",
+    image: "images/lugercane.webp",
     desc: "مسدس Lugercane الكلاسيكي النادر.",
     price: 16
   },
@@ -294,7 +294,7 @@ const products = [
     gameLabel: "MM2",
     badge: "أسطوري ❄️",
     icon: "🏹",
-    image: "images/Icepiercer_2022.png.webp",
+    image: "images/icepiercer.webp",
     desc: "قوس Icepiercer الجليدي الأسطوري.",
     price: 28
   },
@@ -304,7 +304,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "✨",
-    image: "images/Lightbringer.png.webp",
+    image: "images/lightbringer.webp",
     desc: "مسدس Lightbringer المضيء بتفاصيل ذهبية.",
     price: 14
   },
@@ -314,7 +314,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/Luger.png.webp",
+    image: "images/luger.webp",
     desc: "مسدس Luger الذهبي الشهير في MM2.",
     price: 15
   },
@@ -339,7 +339,7 @@ const products = [
     gameLabel: "Blox Fruits",
     badge: "أسطوري 🔥",
     icon: "🦊",
-    image: "images/Kitsune.png-2.webp",
+    image: "images/kitsune.webp",
     desc: "فاكهة Kitsune الأسطورية بقدرات هجومية وسرعة فائقة.",
     price: 30
   },
@@ -400,7 +400,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🔥",
-    image: "images/hellfire.png.webp",
+    image: "images/hellfire.webp",
     desc: "فاكهة نارية بتأثيرات لهب قوية ومميزة.",
     price: 24
   },
@@ -410,7 +410,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🧲",
-    image: "images/Magnet.png-2.webp",
+    image: "images/magnet.webp",
     desc: "فاكهة Magnet بقدرات جذب وتحكم عالية.",
     price: 20
   },
@@ -420,7 +420,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "☠️",
-    image: "images/Venom.png-3.webp",
+    image: "images/venom.webp",
     desc: "فاكهة Venom السامة القوية في القتال والرايد.",
     price: 25
   },
@@ -433,7 +433,7 @@ const products = [
     gameLabel: "Adopt Me!",
     badge: "الأكثر طلباً 🔥",
     icon: "🐢",
-    image: "images/Turtle Pet.png.webp",
+    image: "images/turtle.webp",
     desc: "سلحفاة Turtle الأسطورية الأكثر طلباً للتبادل.",
     price: 25
   },
@@ -444,7 +444,7 @@ const products = [
     gameLabel: "Adopt Me!",
     badge: "نادر ✨",
     icon: "🍓",
-    image: "images/straw.png.webp",
+    image: "images/straw.webp",
     desc: "حيوان Strawberry Bat Dragon المميز والمحبوب.",
     price: 25
   },
@@ -454,7 +454,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🐮",
-    image: "images/Cow AM.png.webp",
+    image: "images/cow.webp",
     desc: "حيوان Cow الكلاسيكي النادر في Adopt Me!.",
     price: 25
   },
@@ -464,7 +464,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🐘",
-    image: "images/Elephant.png.webp",
+    image: "images/elephant.webp",
     desc: "حيوان Elephant النادر من بيضة السفاري.",
     price: 22
   },
@@ -474,7 +474,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🦌",
-    image: "images/Fallow Deer.png.webp",
+    image: "images/fallow-deer.webp",
     desc: "غزال Fallow Deer اللطيف بتفاصيل مميزة.",
     price: 15
   },
@@ -484,7 +484,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "⚡",
-    image: "images/flash-weasel.png.webp",
+    image: "images/flash-weasel.webp",
     desc: "حيوان Flash Weasel السريع والنشيط.",
     price: 12
   },
@@ -494,7 +494,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🔮",
-    image: "images/haetyphoon.png.webp",
+    image: "images/haetae.webp",
     desc: "حيوان Haetae الأسطوري بتأثيرات زرقاء ساحرة.",
     price: 28
   },
@@ -504,7 +504,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🍵",
-    image: "images/Matcha_Cat.png.webp",
+    image: "images/matcha-cat.webp",
     desc: "قطة Matcha Cat اللطيفة بإطلالة خضراء ناعمة.",
     price: 14
   },
@@ -531,6 +531,16 @@ let activeDiscountRate = 0;
 let activePromoCode = "";
 let toastTimer = null;
 
+function renderMediaTag(imagePath, fallbackIcon, altText, isCover = false) {
+  const safeIcon = String(fallbackIcon || "✦").replace(/"/g, "&quot;");
+  const safeAlt = String(altText || "").replace(/"/g, "&quot;");
+  if (!imagePath) {
+    return `<span>${safeIcon}</span>`;
+  }
+  const cls = isCover ? ` class="cover-img"` : "";
+  return `<img src="${imagePath}" alt="${safeAlt}"${cls} onerror="this.outerHTML='<span>${safeIcon}</span>'" />`;
+}
+
 // إظهار إشعار خفيف أنيق
 function showToast(text) {
   const toast = document.getElementById("toast-notification");
@@ -550,9 +560,7 @@ function renderGamesUI() {
 
   if (grid) {
     grid.innerHTML = gamesList.map(g => {
-      const media = g.image
-        ? `<img src="${g.image}" alt="${g.name}" />`
-        : `<span>${g.icon}</span>`;
+      const media = renderMediaTag(g.image, g.icon, g.name, true);
       return `
         <button type="button" class="game-tile" onclick="selectGameFromUI('${g.key}')">
           <div class="game-cover">${media}</div>
@@ -564,9 +572,7 @@ function renderGamesUI() {
 
   if (menuList) {
     menuList.innerHTML = gamesList.map(g => {
-      const thumb = g.image
-        ? `<img src="${g.image}" alt="${g.name}" />`
-        : `${g.icon}`;
+      const thumb = renderMediaTag(g.image, g.icon, g.name, true);
       return `
         <li>
           <button type="button" class="menu-item-btn" onclick="selectGameFromUI('${g.key}', true)">
@@ -640,9 +646,7 @@ function renderProducts(category = "all") {
   }
 
   container.innerHTML = filtered.map(item => {
-    const media = item.image
-      ? `<img src="${item.image}" alt="${item.name}" />`
-      : `<span>${item.icon}</span>`;
+    const media = renderMediaTag(item.image, item.icon, item.name, false);
     const hotBadge = item.badge
       ? `<span class="hot-tag">${item.badge}</span>`
       : "";
@@ -677,9 +681,7 @@ function openProductModal(productId) {
 
   if (badge) badge.innerText = product.gameLabel;
   if (media) {
-    media.innerHTML = product.image
-      ? `<img src="${product.image}" alt="${product.name}" />`
-      : `<span>${product.icon}</span>`;
+    media.innerHTML = renderMediaTag(product.image, product.icon, product.name, false);
   }
   if (title) title.innerText = product.name;
   if (desc) desc.innerText = product.details || product.desc;
