@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إتمام الدفع | حلم HLM</title>
+  <link rel="stylesheet" href="https://cdn.moyasar.com/mpf/1.14.0/moyasar.css" />
+  <script src="https://cdn.moyasar.com/mpf/1.14.0/moyasar.js"></script>
+</head>
+<body>
+  <div class="mysr-form"></div>
+
+  <script>
+    Moyasar.init({
+      element: '.mysr-form',
+      amount: 10000,
+      currency: 'SAR',
+      description: 'طلب من متجر حلم HLM',
+      publishable_api_key: 'pk_live_tLfyGi1y8GVi51En4aWHP5nwA4fBebU9oSMbSJxf',
+      callback_url: 'https://hlmgaming.store/thanks.html',
+      methods: ['creditcard', 'applepay'],
+      apple_pay: {
+        country: 'SA',
+        label: 'حلم HLM',
+        validate_merchant_url: 'https://api.moyasar.com/v1/applepay/initiate'
+      }
+    });
+  </script>
+</body>
+</html>
