@@ -455,16 +455,6 @@ body {
   line-height: 1.6;
 }
 .faq-item.open .faq-answer { display: block; }
-
-/* آراء العملاء */
-.reviews-section {
-  padding: 0 7% 65px;
-}
-.reviews-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 18px;
-}
 .review-card {
   background: linear-gradient(160deg, #1b0f36 0%, #0e091c 100%);
   border: 1px solid rgba(168, 85, 247, 0.28);
@@ -788,3 +778,23 @@ body {
     font-size: 0.82rem;
   }
 }
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: nowrap;
+    gap: 8px;
+    padding: 12px 4%;
+  }
+  .nav-right {
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .cart-btn {
+    padding: 7px 12px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 130;
+  }
+}
+
