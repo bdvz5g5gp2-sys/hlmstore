@@ -498,7 +498,7 @@ const products = [
     desc: "حيوان Haetae الأسطوري بتأثيرات زرقاء ساحرة.",
     price: 30
   },
-  {
+    {
     id: 56,
     name: "Matcha Cat",
     category: "adoptme",
@@ -506,9 +506,23 @@ const products = [
     icon: "🍵",
     image: "images/matchacat.png",
     desc: "قطة Matcha Cat اللطيفة بإطلالة خضراء ناعمة.",
-    price: 30
-];
+    price: 20
+  },
 
+  // ==================== ألعاب أخرى ====================
+  {
+    id: 57,
+    name: "طلب غرض مخصص (أي لعبة)",
+    category: "other",
+    gameLabel: "طلب خاص",
+    badge: "متاح لكل المابات ✨",
+    icon: "✨",
+    image: "",
+    desc: "ما لقيت غرضك؟ اطلبه من أي ماب في روبلوكس ونوفره لك.",
+    details: "أضف هذه البطاقة للسلة واكتب اسم الغرض واللعبة في رسالة الواتساب عند التأكيد، وسيتم تحديد السعر وتوفيره لك بأسرع وقت.",
+    price: 10
+  }
+];
 let cart = [];
 let currentCategory = "all";
 let currentSearchQuery = "";
