@@ -455,6 +455,16 @@ body {
   line-height: 1.6;
 }
 .faq-item.open .faq-answer { display: block; }
+
+/* آراء العملاء */
+.reviews-section {
+  padding: 0 7% 65px;
+}
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
 .review-card {
   background: linear-gradient(160deg, #1b0f36 0%, #0e091c 100%);
   border: 1px solid rgba(168, 85, 247, 0.28);
@@ -504,7 +514,7 @@ body {
   font-weight: 800;
   font-size: 0.9rem;
   box-shadow: 0 8px 24px rgba(22, 163, 74, 0.4);
-  z-index: 150;
+  z-index: 110;
 }
 
 /* السلة الجانبية */
@@ -514,7 +524,7 @@ body {
   left: -380px;
   width: 350px;
   max-width: 90vw;
-  height: 100vh;
+  height: 100dvh;
   background: #0e0a1a;
   border-right: 1px solid rgba(168, 85, 247, 0.35);
   z-index: 260;
@@ -539,7 +549,11 @@ body {
   font-size: 1.8rem;
   cursor: pointer;
 }
-.drawer-body { flex: 1; padding: 20px; overflow-y: auto; }
+.drawer-body {
+  flex: 1 1 auto;
+  padding: 20px 20px 24px;
+  overflow-y: auto;
+}
 .empty-cart { text-align: center; color: #786c91; margin-top: 40px; }
 
 .cart-item {
@@ -562,11 +576,16 @@ body {
 }
 
 .drawer-footer {
-  padding: 20px;
+  flex-shrink: 0;
+  padding: 16px 20px calc(16px + env(safe-area-inset-bottom));
   border-top: 1px solid #1f1636;
   background: #0b0814;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .total-line {
+  width: 100%;
   display: flex;
   justify-content: space-between;
   margin-bottom: 15px;
@@ -576,7 +595,9 @@ body {
 
 .primary-btn {
   width: 100%;
-  padding: 13px;
+  max-width: 280px;
+  margin: 0 auto;
+  padding: 13px 18px;
   background: linear-gradient(135deg, #7c3aed, #5b21b6);
   color: #fff;
   border: none;
@@ -584,6 +605,10 @@ body {
   font-weight: 800;
   font-size: 1rem;
   cursor: pointer;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* نافذة الدفع */
@@ -751,7 +776,13 @@ body {
 /* تحسينات شاشات الجوال */
 @media (max-width: 600px) {
   .navbar {
-    padding: 14px 5%;
+    padding: 12px 4%;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .nav-right {
+    gap: 8px;
+    flex-shrink: 0;
   }
   .brand {
     font-size: 1.25rem;
@@ -760,6 +791,14 @@ body {
   .brand-en {
     font-size: 1rem;
     letter-spacing: 2px;
+  }
+  .cart-btn {
+    padding: 7px 12px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 130;
   }
   .hero h1 {
     font-size: 1.85rem;
@@ -778,23 +817,3 @@ body {
     font-size: 0.82rem;
   }
 }
-@media (max-width: 600px) {
-  .navbar {
-    flex-wrap: nowrap;
-    gap: 8px;
-    padding: 12px 4%;
-  }
-  .nav-right {
-    gap: 8px;
-    flex-shrink: 0;
-  }
-  .cart-btn {
-    padding: 7px 12px;
-    font-size: 0.85rem;
-    white-space: nowrap;
-    flex-shrink: 0;
-    position: relative;
-    z-index: 130;
-  }
-}
-
