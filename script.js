@@ -1,10 +1,10 @@
 // 1. قائمة الألعاب والأقسام
 const gamesList = [
   { key: "all", name: "كل الأقسام", icon: "✦", image: "" },
-  { key: "robux", name: "شحن روبوكس", icon: "⚡", image: "images/robox.png" },
-  { key: "mm2", name: "MM2", icon: "🗡️", image: "images/mm2.png" },
-  { key: "bloxfruits", name: "Blox Fruits", icon: "🍎", image: "images/blox-fruits.png" },
-  { key: "adoptme", name: "Adopt Me!", icon: "🐾", image: "images/turtle.png" },
+  { key: "robux", name: "شحن روبوكس", icon: "⚡", image: "images/robox.png" }, //[span_3](start_span)[span_3](end_span)
+  { key: "mm2", name: "MM2", icon: "🗡️", image: "images/mm2.png" }, //[span_4](start_span)[span_4](end_span)
+  { key: "bloxfruits", name: "Blox Fruits", icon: "🍎", image: "images/blox-fruits.png" }, //[span_5](start_span)[span_5](end_span)
+  { key: "adoptme", name: "Adopt Me!", icon: "🐾", image: "images/turtle.webp" }, //[span_6](start_span)[span_6](end_span)
   { key: "other", name: "ألعاب أخرى", icon: "🎮", image: "" }
 ];
 
@@ -17,7 +17,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "⚡",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_7](start_span)[span_7](end_span)
     desc: "باقة شحن خفيفة وسريعة لحسابك.",
     details: "شحن 150 روبوكس لحسابك في روبلوكس بطريقة آمنة ومنظمة بعد تأكيد الطلب.",
     price: 10
@@ -28,7 +28,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "⚡",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_8](start_span)[span_8](end_span)
     desc: "باقة مناسبة للإضافات داخل الألعاب.",
     details: "شحن 300 روبوكس لحسابك في روبلوكس لشراء الإضافات والملابس داخل المابات.",
     price: 15
@@ -39,7 +39,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "⚡",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_9](start_span)[span_9](end_span)
     desc: "باقة وسط لتطوير السكن أو شراء قيم باس.",
     details: "شحن 500 روبوكس لحسابك لتطوير شخصيتك أو تفعيل القيم باس في ألعابك المفضلة.",
     price: 23
@@ -50,7 +50,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "⚡",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_10](start_span)[span_10](end_span)
     desc: "باقة مميزة تفتح لك خيارات أوسع في المابات.",
     details: "شحن 700 روبوكس لحسابك في روبلوكس بتسليم سريع ومنظم بعد تأكيد الإيصال.",
     price: 30
@@ -62,7 +62,7 @@ const products = [
     gameLabel: "شحن روبوكس",
     badge: "الأكثر طلباً 🔥",
     icon: "⚡",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_11](start_span)[span_11](end_span)
     desc: "الباقة الأكثر طلباً لعشاق التخصيص والقيم باس.",
     details: "شحن 800 روبوكس لحسابك لتفعيل الإضافات الدائمة وتطوير مظهرك داخل اللعبة.",
     price: 32
@@ -73,7 +73,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "💎",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_12](start_span)[span_12](end_span)
     desc: "باقة الألف روبوكس بسعر أوفر وتنفيذ سريع.",
     details: "شحن 1000 روبوكس لحسابك في روبلوكس مع متابعة مباشرة حتى وصول الرصيد.",
     price: 48
@@ -84,7 +84,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "💎",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_13](start_span)[span_13](end_span)
     desc: "باقة كبيرة تناسب الباقات المميزة والملابس النادرة.",
     details: "شحن 1500 روبوكس لحسابك في روبلوكس بطريقة آمنة وموثوقة.",
     price: 60
@@ -96,7 +96,7 @@ const products = [
     gameLabel: "شحن روبوكس",
     badge: "VIP 👑",
     icon: "👑",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_14](start_span)[span_14](end_span)
     desc: "باقة VIP الضخمة بأفضل قيمة مقابل السعر.",
     details: "شحن 2000 روبوكس لحسابك في روبلوكس مع أولوية في التنفيذ والتأكيد.",
     price: 80
@@ -107,7 +107,7 @@ const products = [
     category: "robux",
     gameLabel: "شحن روبوكس",
     icon: "🎟️",
-    image: "images/robox.png",
+    image: "images/robox.png", //[span_15](start_span)[span_15](end_span)
     desc: "تفعيل أي قيم باس تبيه في أي ماب في روبلوكس.",
     details: "اختر هذه الباقة واكتب اسم الماب والقيم باس المطلوب في الواتساب عند التأكيد لتفعيله مباشرة.",
     price: 15
@@ -121,7 +121,7 @@ const products = [
     gameLabel: "MM2",
     badge: "بكج موفّر 🎁",
     icon: "🎁",
-    image: "images/candy.png",
+    image: "images/candy.png", //[span_16](start_span)[span_16](end_span)
     desc: "طقم Candy + Sugar الكلاسيكي معاً بسعر أوفر.",
     details: "احصل على طقم سكين Candy + مسدس Sugar الشهير في MM2 بسعر مخفض وتسليم فوري.",
     price: 19
@@ -133,7 +133,7 @@ const products = [
     gameLabel: "MM2",
     badge: "نادر ✨",
     icon: "🗡️",
-    image: "images/corrupt.png",
+    image: "images/corrupt.png", //[span_17](start_span)[span_17](end_span)
     desc: "سكين Corrupt الكلاسيكي داخل Murder Mystery 2.",
     price: 17
   },
@@ -143,7 +143,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🗡️",
-    image: "images/old-glory.png",
+    image: "images/old-glory.png", //[span_18](start_span)[span_18](end_span)
     desc: "سكين Old Glory بالنجوم والشريط المميز.",
     price: 10
   },
@@ -153,7 +153,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔮",
-    image: "images/elderwood.png",
+    image: "images/elderwood.png", //[span_19](start_span)[span_19](end_span)
     desc: "منجل Elderwood Scythe بتفاصيل بنفسجية غامضة.",
     price: 10
   },
@@ -163,7 +163,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "❄️",
-    image: "images/icewing.png",
+    image: "images/icewing.png", //[span_20](start_span)[span_20](end_span)
     desc: "سيف Icewing بألوان ثلجية وبنفسجية.",
     price: 10
   },
@@ -173,7 +173,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "💎",
-    image: "images/chroma-gem.png",
+    image: "images/chroma-gem.png", //[span_21](start_span)[span_21](end_span)
     desc: "سيف Chroma Gemstone بألوان متدرجة.",
     price: 20
   },
@@ -183,7 +183,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "❄️",
-    image: "images/iceflake.png",
+    image: "images/iceflake.png", //[span_22](start_span)[span_22](end_span)
     desc: "سلاح Iceflake بتصميم ثلجي أنيق.",
     price: 10
   },
@@ -193,7 +193,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🍬",
-    image: "images/sugar.png",
+    image: "images/sugar.png", //[span_23](start_span)[span_23](end_span)
     desc: "مسدس Sugar الأحمر بتصميم مميز.",
     price: 7
   },
@@ -203,7 +203,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🍭",
-    image: "images/candy.png",
+    image: "images/candy.png", //[span_24](start_span)[span_24](end_span)
     desc: "سكين Candy الكلاسيكي الشهير.",
     price: 9
   },
@@ -213,7 +213,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/hallowgun.png",
+    image: "images/hallowgun.png", //[span_25](start_span)[span_25](end_span)
     desc: "مسدس Hallowgun بتصميم الهالوين.",
     price: 8
   },
@@ -223,7 +223,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🤍",
-    image: "images/pearl.png",
+    image: "images/pearl.png", //[span_26](start_span)[span_26](end_span)
     desc: "سلاح Pearl بإطلالة لؤلؤية ناعمة.",
     price: 16
   },
@@ -233,7 +233,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/plasmabeam.png",
+    image: "images/plasmabeam.png", //[span_27](start_span)[span_27](end_span)
     desc: "مسدس Plasmabeam بتأثير طاقة واضح.",
     price: 10
   },
@@ -253,7 +253,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🏏",
-    image: "images/bat.png",
+    image: "images/bat.webp", //[span_28](start_span)[span_28](end_span)
     desc: "سلاح Bat النادر بتصميم كلاسيكي قوي.",
     price: 22
   },
@@ -263,7 +263,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🕯️",
-    image: "images/candleflame.png",
+    image: "images/candleflame.webp", //[span_29](start_span)[span_29](end_span)
     desc: "سكين Candleflame بلهب بنفسجي ساطع.",
     price: 20
   },
@@ -273,7 +273,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "👻",
-    image: "images/spectre.png",
+    image: "images/spectre.webp", //[span_30](start_span)[span_30](end_span)
     desc: "مسدس Spectre بتصميم طيفي أنيق.",
     price: 18
   },
@@ -283,7 +283,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "🔫",
-    image: "images/lugercane.png",
+    image: "images/lugercane.webp", //[span_31](start_span)[span_31](end_span)
     desc: "مسدس Lugercane الكلاسيكي النادر.",
     price: 10
   },
@@ -294,7 +294,7 @@ const products = [
     gameLabel: "MM2",
     badge: "أسطوري ❄️",
     icon: "🏹",
-    image: "images/icepiercer.png",
+    image: "images/icepiercer.webp", //[span_32](start_span)[span_32](end_span)
     desc: "قوس Icepiercer الجليدي الأسطوري.",
     price: 28
   },
@@ -304,7 +304,7 @@ const products = [
     category: "mm2",
     gameLabel: "MM2",
     icon: "✨",
-    image: "images/lightbringer.png",
+    image: "images/lightbringer.webp", //[span_33](start_span)[span_33](end_span)
     desc: "مسدس Lightbringer المضيء بتفاصيل ذهبية.",
     price: 13
   },
@@ -327,7 +327,7 @@ const products = [
     gameLabel: "Blox Fruits",
     badge: "بكج موفّر 🎁",
     icon: "⚡",
-    image: "images/buddha.png",
+    image: "images/buddha.png", //[span_34](start_span)[span_34](end_span)
     desc: "فاكهة Buddha + فاكهة Light معاً بسعر مخفض.",
     details: "بكج مثالي للتلفيل السريع والتنقل بين الجزر في Blox Fruits بسعر أوفر من شراء كل فاكهة لوحدها.",
     price: 25
@@ -339,7 +339,7 @@ const products = [
     gameLabel: "Blox Fruits",
     badge: "أسطوري 🔥",
     icon: "🦊",
-    image: "images/kitsune.png",
+    image: "images/kitsune.webp", //[span_35](start_span)[span_35](end_span)
     desc: "فاكهة Kitsune الأسطورية بقدرات هجومية وسرعة فائقة.",
     price: 15
   },
@@ -350,7 +350,7 @@ const products = [
     gameLabel: "Blox Fruits",
     badge: "الأكثر طلباً 🔥",
     icon: "🟡",
-    image: "images/buddha.png",
+    image: "images/buddha.png", //[span_36](start_span)[span_36](end_span)
     desc: "فاكهة Buddha الأكثر طلباً لتسريع التلفيل.",
     price: 15
   },
@@ -360,7 +360,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🧊",
-    image: "images/ice.png",
+    image: "images/ice.png", //[span_37](start_span)[span_37](end_span)
     desc: "فاكهة Ice الثلجية المناسبة للتلفيل والتنقل.",
     price: 15
   },
@@ -370,7 +370,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🌋",
-    image: "images/magma.png",
+    image: "images/magma.png", //[span_38](start_span)[span_38](end_span)
     desc: "فاكهة Magma البركانية القوية في التلفيل.",
     price: 18
   },
@@ -380,7 +380,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "⭐",
-    image: "images/light.png",
+    image: "images/light.png", //[span_39](start_span)[span_39](end_span)
     desc: "فاكهة Light السريعة في التنقل والبدايات.",
     price: 15
   },
@@ -390,7 +390,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "💨",
-    image: "images/gas.png",
+    image: "images/gas.png", //[span_40](start_span)[span_40](end_span)
     desc: "فاكهة Gas بتأثيرات مميزة وحضور قوي.",
     price: 20
   },
@@ -410,7 +410,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "🧲",
-    image: "images/magnet.png",
+    image: "images/magnet.webp", //[span_41](start_span)[span_41](end_span)
     desc: "فاكهة Magnet بقدرات جذب وتحكم عالية.",
     price: 20
   },
@@ -420,7 +420,7 @@ const products = [
     category: "bloxfruits",
     gameLabel: "Blox Fruits",
     icon: "☠️",
-    image: "images/venom.png",
+    image: "images/venom.webp", //[span_42](start_span)[span_42](end_span)
     desc: "فاكهة Venom السامة القوية في القتال والرايد.",
     price: 25
   },
@@ -433,7 +433,7 @@ const products = [
     gameLabel: "Adopt Me!",
     badge: "الأكثر طلباً 🔥",
     icon: "🐢",
-    image: "images/turtle.png",
+    image: "images/turtle.webp", //[span_43](start_span)[span_43](end_span)
     desc: "سلحفاة Turtle الأسطورية الأكثر طلباً للتبادل.",
     price: 30
   },
@@ -454,7 +454,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🐮",
-    image: "images/cow.png",
+    image: "images/cow.webp", //[span_44](start_span)[span_44](end_span)
     desc: "حيوان Cow الكلاسيكي النادر في Adopt Me!.",
     price: 40
   },
@@ -464,7 +464,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🐘",
-    image: "images/elephant.png",
+    image: "images/elephant.webp", //[span_45](start_span)[span_45](end_span)
     desc: "حيوان Elephant النادر من بيضة السفاري.",
     price: 22
   },
@@ -474,7 +474,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🦌",
-    image: "images/fallow-deer.png",
+    image: "images/fallow-deer.webp", //[span_46](start_span)[span_46](end_span)
     desc: "غزال Fallow Deer اللطيف بتفاصيل مميزة.",
     price: 15
   },
@@ -504,7 +504,7 @@ const products = [
     category: "adoptme",
     gameLabel: "Adopt Me!",
     icon: "🍵",
-    image: "images/matcha-cat.png",
+    image: "images/matcha-cat.webp", //[span_47](start_span)[span_47](end_span)
     desc: "قطة Matcha Cat اللطيفة بإطلالة خضراء ناعمة.",
     price: 20
   },
@@ -531,6 +531,17 @@ let activeDiscountRate = 0;
 let activePromoCode = "";
 let toastTimer = null;
 
+function handleImgError(imgEl, altSrc, fallbackIcon) {
+  if (altSrc && !imgEl.dataset.triedAlt) {
+    imgEl.dataset.triedAlt = "1";
+    imgEl.src = altSrc;
+    return;
+  }
+  const span = document.createElement("span");
+  span.textContent = fallbackIcon || "✦";
+  imgEl.replaceWith(span);
+}
+
 function renderMediaTag(imagePath, fallbackIcon, altText, isCover = false) {
   const safeIcon = String(fallbackIcon || "✦").replace(/"/g, "&quot;");
   const safeAlt = String(altText || "").replace(/"/g, "&quot;");
@@ -544,10 +555,9 @@ function renderMediaTag(imagePath, fallbackIcon, altText, isCover = false) {
     ? imagePath.replace(/\.webp$/i, ".png")
     : "";
 
-  const onErrHandler = altExtPath
-    ? `if(!this.dataset.triedAlt){this.dataset.triedAlt='1';this.src='${altExtPath}';}else{this.outerHTML='<span>${safeIcon}</span>';}`
-    : `this.outerHTML='<span>${safeIcon}</span>';`;
-}}
+  return `<img src="${imagePath}" alt="${safeAlt}"${cls} onerror="handleImgError(this, '${altExtPath}', '${safeIcon}')" />`;
+}
+
 // إظهار إشعار خفيف أنيق
 function showToast(text) {
   const toast = document.getElementById("toast-notification");
