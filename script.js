@@ -538,9 +538,16 @@ function renderMediaTag(imagePath, fallbackIcon, altText, isCover = false) {
     return `<span>${safeIcon}</span>`;
   }
   const cls = isCover ? ` class="cover-img"` : "";
-  return `<img src="${imagePath}" alt="${safeAlt}"${cls} onerror="this.outerHTML='<span>${safeIcon}</span>'" />`;
-}
+  const altExtPath = imagePath.endsWith(".png")
+    ? imagePath.replace(/\.png$/i, ".webp")
+    : imagePath.endsWith(".webp")
+    ? imagePath.replace(/\.webp$/i, ".png")
+    : "";
 
+  const onErrHandler = altExtPath
+    ? `if(!this.dataset.triedAlt){this.dataset.triedAlt='1';this.src='${altExtPath}';}else{this.outerHTML='<span>${safeIcon}</span>';}`
+    : `this.outerHTML='<span>${safeIcon}</span>';`;
+}}
 // إظهار إشعار خفيف أنيق
 function showToast(text) {
   const toast = document.getElementById("toast-notification");
